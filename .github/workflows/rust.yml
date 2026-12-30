@@ -97,7 +97,7 @@ jobs:
         7z x -oasio asio.zip
         move asio\*\* asio\
         # choco install asio4all  # Probably not necessary for now
-        choco install llvm
+        choco upgrade llvm -y
 
     - name: Build
       run: cargo build --release
